@@ -2,16 +2,26 @@
 ![f1]
 <details>
   <summary>1. Сильный минимум</summary>
-  <img src="https://github.com/niquepolice/mou/blob/master/siln_min1.jpg">
+  <img src="https://github.com/niquepolice/mou/blob/master/siln_min1.png">
+
 -----------------
-  <img src="https://github.com/niquepolice/mou/blob/master/siln_min2.jpg">
+Допустимый процесс:
+
+  <img src="https://github.com/niquepolice/mou/blob/master/siln_min2.png">
+
 ---------
-  <img src="https://github.com/niquepolice/mou/blob/master/siln_min31.jpg">
-  <img src="https://github.com/niquepolice/mou/blob/master/siln_min32.jpg">
+Задача Р:
+
+  <img src="https://github.com/niquepolice/mou/blob/master/siln_min31.png">
+  <img src="https://github.com/niquepolice/mou/blob/master/siln_min32.png">
 </details>
 <details>
   <summary>2. В каком пространстве рассматривают задачу Лагранжа?</summary>
   <img src="https://github.com/niquepolice/mou/blob/master/lagr_space.jpg">
+
+---------
+Задача Лагранжа:
+  <img src="https://github.com/niquepolice/mou/blob/master/lagr_problem.png">
 </details>
 <details>
   <summary>3, 4, 5 Банахово пространство W. Нормы.</summary>
