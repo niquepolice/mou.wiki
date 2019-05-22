@@ -1,22 +1,51 @@
-1. Сильный минимум
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m\Omega\mu
+![f1]
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+<details>
+  <summary>1. Сильный минимум</summary>
+
+  <img src="https://pp.userapi.com/c850632/v850632955/125049/3ELzayXcm2A.jpg">
+  <img src="https://pp.userapi.com/c850632/v850632955/125050/suRuikgAFuM.jpg">
+</details>
+
+
 
 <details>
   <summary>2. В каком пространстве рассматривают задачу Лагранжа?</summary>
 
-  ![f1]
+
   <img src="https://pp.userapi.com/c850632/v850632955/125001/hIRfYkF5dI4.jpg">
 </details>
 
 
 
 Банахово пространство W. 
+<details>
+  <summary></summary>
+
+  <img src="">
+</details>
 
 Норма .
+<details>
+  <summary></summary>
+
+  <img src="">
+</details>
 Норма   .
+<details>
+  <summary></summary>
+
+  <img src="">
+</details>
 Слабый минимум.
+<details>
+  <summary></summary>
+
+  <img src="">
+</details>
 Задача со смешанным видом функционала.
 Как задачу со смешанным видом функционала свести к задаче с терминальным видом функционала?
 Сильный/слабый минимум в задаче быстродействия. 
