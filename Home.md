@@ -1,53 +1,56 @@
-
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m\Omega\mu
 ![f1]
-
-
 <details>
   <summary>1. Сильный минимум</summary>
-
-  <img src="https://pp.userapi.com/c850632/v850632955/125049/3ELzayXcm2A.jpg">
-  <img src="https://pp.userapi.com/c850632/v850632955/125050/suRuikgAFuM.jpg">
+  <img src="https://github.com/niquepolice/mou/blob/master/siln_min1.jpg">
+-----------------
+  <img src="https://github.com/niquepolice/mou/blob/master/siln_min2.jpg">
+---------
+  <img src="https://github.com/niquepolice/mou/blob/master/siln_min31.jpg">
+  <img src="https://github.com/niquepolice/mou/blob/master/siln_min32.jpg">
 </details>
-
-
-
 <details>
   <summary>2. В каком пространстве рассматривают задачу Лагранжа?</summary>
-
-
-  <img src="https://pp.userapi.com/c850632/v850632955/125001/hIRfYkF5dI4.jpg">
+  <img src="https://github.com/niquepolice/mou/blob/master/lagr_space.jpg">
 </details>
+<details>
+  <summary>3, 4, 5 Банахово пространство W. Нормы.</summary>
+  <img src="https://github.com/niquepolice/mou/blob/master/4.jpg">
+</details>
+<details>
+  <summary>6. Слабый минимум.</summary>
+  <img src="https://github.com/niquepolice/mou/blob/master/5.jpg">
+</details>
+<details>
+  <summary>7. Задача со смешанным видом функционала.</summary>
+  <img src="https://github.com/niquepolice/mou/blob/master/6.jpg">
+</details>
+<details>
+  <summary>8. Как задачу со смешанным видом функционала свести к задаче с терминальным видом функционала?</summary>
+  <img src="https://github.com/niquepolice/mou/blob/master/7.jpg">
+</details>
+<details>
+  <summary></summary>
 
+  <img src="">
+</details>
+<details>
+  <summary></summary>
 
+  <img src="">
+</details>
+<details>
+  <summary></summary>
 
-Банахово пространство W. 
+  <img src="">
+</details>
 <details>
   <summary></summary>
 
   <img src="">
 </details>
 
-Норма .
-<details>
-  <summary></summary>
 
-  <img src="">
-</details>
-Норма   .
-<details>
-  <summary></summary>
-
-  <img src="">
-</details>
-Слабый минимум.
-<details>
-  <summary></summary>
-
-  <img src="">
-</details>
-Задача со смешанным видом функционала.
-Как задачу со смешанным видом функционала свести к задаче с терминальным видом функционала?
 Сильный/слабый минимум в задаче быстродействия. 
 Как задача с незакрепленным временем может быть сведена к задаче с закрепленным временем?
 Условия оптимальности в задаче вариационного исчисления. 
