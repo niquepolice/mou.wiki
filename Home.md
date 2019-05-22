@@ -21,6 +21,7 @@
 
 ---------
 Задача Лагранжа:
+
   <img src="https://github.com/niquepolice/mou/blob/master/lagr_problem.png">
 </details>
 <details>
@@ -30,6 +31,11 @@
 <details>
   <summary>6. Слабый минимум.</summary>
   <img src="https://github.com/niquepolice/mou/blob/master/5.jpg">
+
+---
+Cильный минимум в задаче Лагранжа:
+
+  <img src="https://github.com/niquepolice/mou/blob/master/lagr_siln.jpg">
 </details>
 <details>
   <summary>7. Задача со смешанным видом функционала.</summary>
