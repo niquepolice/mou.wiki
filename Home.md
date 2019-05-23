@@ -59,7 +59,7 @@ Cильный минимум в задаче Лагранжа:
   <img src="https://github.com/niquepolice/mou/blob/master/var_opt2.png">
 </details>
 <details>
-  <summary>12,13 Лагранжиан, Функция Понтрягина в задаче Лагранжа (Больца)</summary>
+  <summary>12,13 Лагранжиан, функция Понтрягина в задаче Лагранжа (Больца)</summary>
   <img src="https://github.com/niquepolice/mou/blob/master/lagr_func.png">
 </details>
 <details>
