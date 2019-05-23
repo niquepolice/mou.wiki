@@ -59,6 +59,16 @@ Cильный минимум в задаче Лагранжа:
   <img src="https://github.com/niquepolice/mou/blob/master/var_opt2.png">
 </details>
 <details>
+  <summary>12,13 Лагранжиан, Функция Понтрягина в задаче Лагранжа (Больца)</summary>
+  <img src="https://github.com/niquepolice/mou/blob/master/lagr_func.png">
+</details>
+<details>
+  <summary></summary>
+
+  <img src="">
+</details>
+
+<details>
   <summary></summary>
 
   <img src="">
@@ -68,7 +78,6 @@ Cильный минимум в задаче Лагранжа:
 
   <img src="">
 </details>
-
 
 Сильный/слабый минимум в задаче быстродействия. 
 Как задача с незакрепленным временем может быть сведена к задаче с закрепленным временем?
