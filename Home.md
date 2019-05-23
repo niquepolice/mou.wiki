@@ -35,7 +35,7 @@
 ---
 Cильный минимум в задаче Лагранжа:
 
-  <img src="https://github.com/niquepolice/mou/blob/master/lagr_siln.jpg">
+  <img src="https://github.com/niquepolice/mou/blob/master/lagr_siln.png">
 </details>
 <details>
   <summary>7. Задача со смешанным видом функционала.</summary>
@@ -46,14 +46,17 @@ Cильный минимум в задаче Лагранжа:
   <img src="https://github.com/niquepolice/mou/blob/master/7.jpg">
 </details>
 <details>
-  <summary></summary>
 
-  <img src="">
+  <summary>9. Сильный/слабый минимум в задаче быстродействия.</summary>
+
+  <img src="https://github.com/niquepolice/mou/blob/master/bistr.png">
 </details>
-<details>
-  <summary></summary>
 
-  <img src="">
+<details>
+  <summary>11. Условия оптимальности в задаче вариационного исчисления.</summary>
+
+  <img src="https://github.com/niquepolice/mou/blob/master/var_opt1.png">
+  <img src="https://github.com/niquepolice/mou/blob/master/var_opt2.png">
 </details>
 <details>
   <summary></summary>
